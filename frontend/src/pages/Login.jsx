@@ -36,20 +36,37 @@ export default function Login() {
 
       {/* Left Side - 3D Illustration */}
       <div className="hidden lg:flex w-1/2 flex-col items-center justify-center relative p-12 z-10">
-        <motion.div
-          initial={{ opacity: 0, x: -30 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
-          className="text-center"
-        >
-          <img 
-            src="/3d-tasks.png" 
-            alt="Task Manager 3D" 
-            className="w-full max-w-lg object-contain drop-shadow-[0_0_40px_rgba(124,58,237,0.3)] animate-[orbFloat_6s_ease-in-out_infinite]"
-          />
-          <h2 className="text-3xl font-bold text-white mt-8 mb-2">Welcome Back</h2>
-          <p className="text-[#9898b8]">Log in to continue managing your team's tasks efficiently.</p>
-        </motion.div>
+       <motion.div
+  initial={{ opacity: 0, scale: 0.9 }}
+  animate={{ opacity: 1, scale: 1 }}
+  transition={{ duration: 0.6 }}
+  className="flex justify-center items-center"
+>
+  <div className="relative group">
+    
+    {/* Glow Background */}
+    <div className="absolute inset-0 rounded-3xl blur-2xl opacity-40 bg-gradient-to-r from-purple-500 via-blue-500 to-pink-500 group-hover:opacity-70 transition duration-500"></div>
+
+    {/* Image */}
+    <img 
+      src="/robotic-tasks.png" 
+      alt="Robotic Task Manager" 
+      className="
+        relative
+        w-full max-w-lg
+        object-contain
+        rounded-3xl
+        border border-white/20
+        shadow-[0_20px_60px_rgba(0,0,0,0.5)]
+        transform
+        transition
+        duration-500
+        hover:scale-105
+        animate-float
+      "
+    />
+  </div>
+</motion.div>
       </div>
 
       {/* Right Side - Form */}
@@ -66,17 +83,19 @@ export default function Login() {
               style={{ background: 'linear-gradient(135deg, #7c3aed, #2563eb)', boxShadow: '0 10px 40px rgba(124,58,237,0.4)' }}>
               T
             </div>
-            <h1 className="text-3xl font-bold gradient-text mb-1">Welcome Back</h1>
-            <p className="text-sm" style={{ color: 'rgba(255,255,255,0.4)' }}>Sign in to Team Task Manager</p>
+            <h1 className="text-2xl font-bold gradient-text mb-1 text-center w-full">Sign in to Task Manager</h1>
           </div>
 
-          <div className="hidden lg:block mb-8">
-            <h1 className="text-3xl font-bold gradient-text mb-1">Welcome Back</h1>
-            <p className="text-sm" style={{ color: 'rgba(255,255,255,0.4)' }}>Sign in to Team Task Manager</p>
+          <div className="hidden lg:block mb-8 text-center">
+            <h1 className="text-3xl font-bold gradient-text mb-1">Sign in to Task Manager</h1>
           </div>
 
           {/* Card */}
-          <div className="glass p-8" style={{ boxShadow: '0 30px 80px rgba(0,0,0,0.5), 0 0 60px rgba(124,58,237,0.08)' }}>
+          <div className="glass p-12 w-full max-w-lg mx-auto rounded-[2.5rem] transition-all duration-300 hover:scale-[1.02]" style={{ boxShadow:`
+    0 40px 100px rgba(0,0,0,0.6),
+    0 0 80px rgba(9, 152, 180, 0.38),
+    inset 0 0 20px rgba(255,255,255,0.05)
+  ` }}>
             {error && (
               <motion.div
                 initial={{ opacity: 0, y: -8 }}

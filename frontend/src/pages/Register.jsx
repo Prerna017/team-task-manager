@@ -43,12 +43,10 @@ export default function Register() {
           className="text-center"
         >
           <img 
-            src="/3d-tasks.png" 
-            alt="Task Manager 3D" 
+            src="/robotic-tasks.png" 
+            alt="Robotic Task Manager" 
             className="w-full max-w-lg object-contain drop-shadow-[0_0_40px_rgba(124,58,237,0.3)] animate-[orbFloat_6s_ease-in-out_infinite]"
           />
-          <h2 className="text-3xl font-bold text-white mt-8 mb-2">Manage tasks like a pro</h2>
-          <p className="text-[#9898b8]">Streamline your workflow with our intelligent task management dashboard.</p>
         </motion.div>
       </div>
 
@@ -74,7 +72,7 @@ export default function Register() {
             <p className="text-sm" style={{ color: 'rgba(255,255,255,0.4)' }}>Join Team Task Manager today</p>
           </div>
 
-          <div className="glass p-8" style={{ boxShadow: '0 30px 80px rgba(0,0,0,0.5), 0 0 60px rgba(124,58,237,0.08)' }}>
+          <div className="glass p-8 rounded-[2.5rem]" style={{ boxShadow: '0 30px 80px rgba(0,0,0,0.5), 0 0 60px rgba(124,58,237,0.08)' }}>
             {error && (
               <motion.div initial={{ opacity: 0, y: -8 }} animate={{ opacity: 1, y: 0 }}
                 className="mb-5 p-3 rounded-xl text-sm font-medium"
